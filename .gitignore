@@ -1,5 +1,7 @@
 /.vscode
 /build
+/docs/.bundle
+/docs/_site
 /node_modules
 /src/data/*.json
 /src/data/.last-modified
