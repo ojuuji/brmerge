@@ -1,5 +1,7 @@
+/.vscode
 /build
 /node_modules
 /src/data/*.json
+/src/data/.last-modified
 /tables/rb.db*
 /.env*
