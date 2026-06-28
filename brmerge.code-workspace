@@ -1,0 +1,43 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "docs"
+		}
+	],
+	"settings": {
+		"files.exclude": {
+			"build": true,
+			".bundle": true,
+			"docs": true,
+			"node_modules": true,
+			"_site": true
+		},
+		"rubyLsp.rubyVersionManager": {
+			"identifier": "none"
+		}
+	},
+	"tasks": {
+		"version": "2.0.0",
+		"tasks": [
+			{
+				"label": "npm run start",
+				"command": "npm run start",
+				"type": "shell",
+				"group": {
+					"kind": "build",
+					"isDefault": true
+				}
+			},
+			{
+				"label": "Jekyll Serve",
+				"command": "bundle exec jekyll serve",
+				"options": {"cwd": "site"},
+				"type": "shell",
+				"group": "build"
+			}
+		]
+	}
+}
