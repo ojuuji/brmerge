@@ -17,7 +17,8 @@
 		},
 		"rubyLsp.rubyVersionManager": {
 			"identifier": "none"
-		}
+		},
+		"terminal.integrated.defaultProfile.windows": "Git Bash"
 	},
 	"tasks": {
 		"version": "2.0.0",
@@ -26,15 +27,12 @@
 				"label": "npm run start",
 				"command": "npm run start",
 				"type": "shell",
-				"group": {
-					"kind": "build",
-					"isDefault": true
-				}
+				"group": "build"
 			},
 			{
 				"label": "Jekyll Serve",
 				"command": "bundle exec jekyll serve",
-				"options": {"cwd": "site"},
+				"options": {"cwd": "docs"},
 				"type": "shell",
 				"group": "build"
 			}

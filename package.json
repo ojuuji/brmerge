@@ -16,11 +16,10 @@
     "serve": "^14.2.2"
   },
   "scripts": {
-    "prestart": "bash ./generate-version.sh && bash ./src/data/prepare.sh",
-    "prebuild": "bash ./generate-version.sh && bash ./src/data/prepare.sh",
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "build-localhost": "cross-env PUBLIC_URL=/ npm run build"
+    "prepare": "bash generate-version.sh && bash src/data/prepare.sh",
+    "start": "npm run prepare && react-scripts start",
+    "build": "npm run prepare && react-scripts build",
+    "install": "npm run build && bash -c 'cp -rT build/ docs/_site/'"
   },
   "eslintConfig": {
     "extends": [
