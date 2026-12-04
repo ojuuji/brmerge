@@ -16,7 +16,7 @@ jobs:
           curl -LO https://github.com/ojuuji/rb.db/releases/download/latest/rb.db.sha256
           echo "hash=$(cut -f1 -d' ' rb.db.sha256)" >> $GITHUB_OUTPUT
 
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         id: cache
         with:
           path: rb.db.sha256
