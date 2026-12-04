@@ -17,8 +17,8 @@
   },
   "scripts": {
     "prepare": "bash generate-version.sh && bash src/data/prepare.sh",
-    "start": "npm run prepare && react-scripts start",
-    "build": "npm run prepare && react-scripts build",
+    "start": "npm run prepare && react-app-rewired start",
+    "build": "npm run prepare && react-app-rewired build",
     "install": "npm run build && bash -c 'cp -rT build/ docs/_site/'"
   },
   "eslintConfig": {
@@ -37,5 +37,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "react-app-rewired": "^2.2.1"
   }
 }
