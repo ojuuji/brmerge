@@ -1,4 +1,5 @@
 import { Container, Dropdown, Nav, Navbar } from 'react-bootstrap';
+import packageInfo from '../../package.json';
 import { useDarkMode } from '../contexts/DarkModeProvider';
 // import logo from '../logo.svg';
 
@@ -17,7 +18,7 @@ export default function Header({toggleShowImport, toggleShowOptions, toggleShowA
       <Container fluid>
         <Navbar.Brand>
           <img alt="Logo" src={process.env.PUBLIC_URL + '/logo.svg'} width='30' height='30' className='align-top'/>
-          {' '}{process.env.REACT_APP_NAME}
+          {' '}{packageInfo.productName}
         </Navbar.Brand>
         <Nav className='mx-2'>
           <Nav.Link onClick={toggleShowImport}>Import</Nav.Link>

@@ -12,8 +12,6 @@ port: 4009
 title: BRmerge
 lang: "en"
 description: Merge inventories from Rebrickable.
-author:
-  name: Mikalai Ananenka
 url: "https://brmerge.app"
 
 theme: jekyll-theme-primer
